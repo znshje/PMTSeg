@@ -1,0 +1,15 @@
+experiment_name: pmtseg
+log_dir: ./logs
+run_name: sample
+data_path: /path/to/data
+model_name: model_pmtseg
+use_modal_fusion: true
+batch_size: 2
+classes: 16
+epochs: 450
+lr: 1e-3
+gpu: 0
+seed: 1337
+folds: 5
+warmup_epochs: 20
+desc: "The PMTSeg config sample"
