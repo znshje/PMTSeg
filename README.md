@@ -154,10 +154,13 @@ A: Ensure you have run `pip install -e revras/` and that the project root is in 
 ## Citation
 
 ```bibtex
-@inproceedings{pmtseg2026,
-  title={Photo-Guided Tooth Segmentation on 3D Oral Scan Model},
-  booktitle={CVPR},
-  year={2026}
+@InProceedings{Zhuang_2026_CVPR,
+    author    = {Zhuang, Shaojie and Wei, Guangshun and He, Jiangxin and Zhou, Yuanfeng},
+    title     = {Photo-Guided Tooth Segmentation on 3D Oral Scan Model},
+    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+    month     = {June},
+    year      = {2026},
+    pages     = {37558-37567}
 }
 ```
 
